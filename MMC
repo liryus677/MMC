@@ -1,0 +1,17 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner teclado = new Scanner(System.in);
+        System.out.println("digite o primeiro numero do mmc ");
+        int n1 = teclado.nextInt();
+        System.out.println("digite o segundo numero do mmc ");
+        int n2 = teclado.nextInt();
+        int maior = (n1 > n2) ? n1 : n2;
+        int numero = maior;
+        while (numero % n1 != 0 || numero % n2 != 0) {
+            numero = numero + maior;
+        }
+        System.out.println("0 MMC é: " + numero);
+
+    }
+PRIMERIO CODIGO
